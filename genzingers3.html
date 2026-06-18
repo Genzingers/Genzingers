@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genzingers | Music. Community. Change.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0f172a', /* Deep slate blue */
+                            purple: '#6d28d9', /* Vibrant music violet */
+                            accent: '#f59e0b', /* Energetic amber */
+                            light: '#f8fafc'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-light text-slate-800 font-sans tracking-wide">
+
+    <header class="sticky top-0 z-50 bg-brand-dark/95 backdrop-blur-md text-white shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-2xl font-black tracking-wider text-brand-accent">GENZINGERS</span>
+            </a>
+            
+            <nav class="hidden lg:flex space-x-8 font-medium text-sm uppercase tracking-wider">
+                <a href="#" class="hover:text-brand-accent transition-colors">Home</a>
+                <a href="#about" class="hover:text-brand-accent transition-colors">About Us</a>
+                <a href="#programs" class="hover:text-brand-accent transition-colors">Our Programs</a>
+                <a href="#leadership" class="hover:text-brand-accent transition-colors">Leadership</a>
+                <a href="#gallery" class="hover:text-brand-accent transition-colors">Gallery</a>
+                <a href="#get-involved" class="hover:text-brand-accent transition-colors">Get Involved</a>
+                <a href="#contact" class="hover:text-brand-accent transition-colors">Contact</a>
+            </nav>
+
+            <div class="hidden lg:block">
+                <a href="#get-involved" class="bg-brand-accent hover:bg-amber-600 text-brand-dark font-bold px-5 py-2 rounded-full transition-transform transform hover:scale-105 inline-block text-sm">
+                    DONATE <i class="fa-solid fa-heart ml-1"></i>
+                </a>
+            </div>
+
+            <button id="menu-btn" class="lg:hidden text-white focus:outline-none" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-brand-dark border-t border-slate-700 px-6 py-4 space-y-3">
+            <a href="#" class="block text-white hover:text-brand-accent py-2">Home</a>
+            <a href="#about" class="block text-white hover:text-brand-accent py-2">About Us</a>
+            <a href="#programs" class="block text-white hover:text-brand-accent py-2">Our Programs</a>
+            <a href="#leadership" class="block text-white hover:text-brand-accent py-2">Leadership</a>
+            <a href="#gallery" class="block text-white hover:text-brand-accent py-2">Gallery</a>
+            <a href="#get-involved" class="block text-white hover:text-brand-accent py-2">Get Involved</a>
+            <a href="#contact" class="block text-white hover:text-brand-accent py-2">Contact</a>
+            <a href="#get-involved" class="block text-center bg-brand-accent text-brand-dark font-bold py-2 rounded-md mt-4">DONATE</a>
+        </div>
+    </header>
+
+    <section class="relative bg-gradient-to-br from-brand-dark via-slate-900 to-brand-purple text-white py-24 md:py-36 px-6 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="container mx-auto max-w-5xl text-center relative z-10">
+            <span class="inline-block bg-brand-purple/40 text-brand-accent text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6 border border-brand-purple">Est. 2025</span>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                Empowering Youth Through <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-purple-400">Music, Creativity</span>, and Social Impact
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-10 leading-relaxed">
+                Genzingers is a youth-driven NGO and musical collective founded with a vision to inspire positive change through music, culture, education, and community service. We believe that art has the power to unite people, amplify voices, and create meaningful social transformation.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#get-involved" class="w-full sm:w-auto bg-brand-purple hover:bg-purple-800 text-white font-semibold px-8 py-3.5 rounded-lg shadow-lg transition-all transform hover:-translate-y-0.5">
+                    Join Us
+                </a>
+                <a href="#get-involved" class="w-full sm:w-auto bg-brand-accent hover:bg-amber-600 text-brand-dark font-bold px-8 py-3.5 rounded-lg shadow-lg transition-all transform hover:-translate-y-0.5">
+                    Donate
+                </a>
+                <a href="#programs" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-3.5 rounded-lg backdrop-blur-sm border border-white/20 transition-all">
+                    Explore Our Work
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 px-6 bg-white">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Who We Are</h2>
+                <div class="h-1 w-20 bg-brand-purple mx-auto rounded-full"></div>
+                <p class="text-slate-600 max-w-3xl mx-auto mt-6 text-lg leading-relaxed">
+                    Genzingers began as a musical band and evolved into a community-focused NGO dedicated to empowering young people through artistic expression, social awareness, and volunteer-driven initiatives. Founded by Biswarup Dutta and co-founded by Priyanjana Debnath, Genzingers serves as a platform where creativity meets social responsibility.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 items-stretch mt-12">
+                <div class="bg-gradient-to-br from-brand-dark to-slate-900 text-white p-8 md:p-10 rounded-2xl shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-purple/30 w-12 h-12 rounded-xl flex items-center justify-center mb-6 border border-brand-purple/50">
+                            <i class="fa-solid fa-eye text-brand-accent text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Our Vision</h3>
+                        <p class="text-slate-300 leading-relaxed">
+                            To create an inclusive society where music, art, and community engagement inspire positive change and empower future generations.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-8 md:p-10 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="bg-purple-100 w-12 h-12 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-bullseye text-brand-purple text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-dark mb-6">Our Mission</h3>
+                    <ul class="space-y-3.5 text-slate-700">
+                        <li class="flex items-start"><i class="fa-solid fa-circle-check text-brand-purple mt-1 mr-3 flex-shrink-0"></i> Promote music and cultural awareness.</li>
+                        <li class="flex items-start"><i class="fa-solid fa-circle-check text-brand-purple mt-1 mr-3 flex-shrink-0"></i> Support youth development and leadership.</li>
+                        <li class="flex items-start"><i class="fa-solid fa-circle-check text-brand-purple mt-1 mr-3 flex-shrink-0"></i> Organize community service initiatives.</li>
+                        <li class="flex items-start"><i class="fa-solid fa-circle-check text-brand-purple mt-1 mr-3 flex-shrink-0"></i> Encourage creativity, education, and social responsibility.</li>
+                        <li class="flex items-start"><i class="fa-solid fa-circle-check text-brand-purple mt-1 mr-3 flex-shrink-0"></i> Build a network of volunteers committed to positive impact.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="py-20 px-6 bg-slate-50 border-t border-b border-slate-100">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Our Programs</h2>
+                <div class="h-1 w-20 bg-brand-purple mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="text-3xl mb-4 text-brand-purple"><i class="fa-solid fa-music"></i></div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-2">Music for Change</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Using music performances and workshops to inspire, educate, and unite communities.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="text-3xl mb-4 text-brand-purple"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-2">Youth Empowerment</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Providing opportunities for skill development, leadership training, and creative expression.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="text-3xl mb-4 text-brand-purple"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-2">Community Outreach</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Organizing awareness campaigns, charity drives, and volunteer activities.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="text-3xl mb-4 text-brand-purple"><i class="fa-solid fa-masks-theater"></i></div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-2">Cultural Events</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Hosting concerts, festivals, and cultural programs that celebrate diversity and creativity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="leadership" class="py-20 px-6 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Meet Our Leadership</h2>
+                <div class="h-1 w-20 bg-brand-purple mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-slate-50 rounded-2xl p-6 text-center border border-slate-200/60 shadow-sm hover:border-brand-purple/30 transition-colors">
+                    <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 flex items-center justify-center text-slate-400 border-4 border-white shadow-md">
+                        <i class="fa-solid fa-user text-5xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-dark">Biswarup Dutta</h3>
+                    <p class="text-brand-purple font-semibold text-sm tracking-wide uppercase mb-3">Founder & President</p>
+                    <p class="text-sm text-slate-600 max-w-xs mx-auto">Visionary leader dedicated to using music and community engagement as tools for social transformation.</p>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl p-6 text-center border border-slate-200/60 shadow-sm hover:border-brand-purple/30 transition-colors">
+                    <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 flex items-center justify-center text-slate-400 border-4 border-white shadow-md">
+                        <i class="fa-solid fa-user text-5xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-dark">Priyanjana Debnath</h3>
+                    <p class="text-brand-purple font-semibold text-sm tracking-wide uppercase mb-3">Co-Founder</p>
+                    <p class="text-sm text-slate-600 max-w-xs mx-auto">Passionate about youth empowerment, creativity, and building meaningful community initiatives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-20 px-6 bg-slate-900 text-white">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Gallery</h2>
+                <div class="h-1 w-20 bg-brand-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="relative group overflow-hidden bg-slate-800 rounded-xl aspect-[4/3] flex flex-col justify-end p-6 border border-slate-700">
+                    <i class="fa-solid fa-guitar text-4xl text-brand-accent/40 absolute top-6 right-6"></i>
+                    <h4 class="text-lg font-bold z-10">Live Music Performances</h4>
+                </div>
+                <div class="relative group overflow-hidden bg-slate-800 rounded-xl aspect-[4/3] flex flex-col justify-end p-6 border border-slate-700">
+                    <i class="fa-solid fa-users text-4xl text-brand-accent/40 absolute top-6 right-6"></i>
+                    <h4 class="text-lg font-bold z-10">Community Events</h4>
+                </div>
+                <div class="relative group overflow-hidden bg-slate-800 rounded-xl aspect-[4/3] flex flex-col justify-end p-6 border border-slate-700">
+                    <i class="fa-solid fa-hands-holding text-4xl text-brand-accent/40 absolute top-6 right-6"></i>
+                    <h4 class="text-lg font-bold z-10">Volunteer Activities</h4>
+                </div>
+                <div class="relative group overflow-hidden bg-slate-800 rounded-xl aspect-[4/3] flex flex-col justify-end p-6 border border-slate-700 lg:col-start-2 lg:col-span-1 sm:col-span-2">
+                    <i class="fa-solid fa-chalkboard-user text-4xl text-brand-accent/40 absolute top-6 right-6"></i>
+                    <h4 class="text-lg font-bold z-10">Youth Workshops</h4>
+                </div>
+                <div class="relative group overflow-hidden bg-slate-800 rounded-xl aspect-[4/3] flex flex-col justify-end p-6 border border-slate-700 sm:col-span-2 lg:col-span-1">
+                    <i class="fa-solid fa-theater-masks text-4xl text-brand-accent/40 absolute top-6 right-6"></i>
+                    <h4 class="text-lg font-bold z-10">Cultural Programs</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="get-involved" class="py-20 px-6 bg-gradient-to-br from-brand-purple to-indigo-900 text-white">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Get Involved</h2>
+                <div class="h-1 w-20 bg-brand-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-xl border border-white/10 flex flex-col justify-between text-center">
+                    <div>
+                        <i class="fa-solid fa-user-plus text-3xl text-brand-accent mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">Become a Volunteer</h3>
+                        <p class="text-sm text-slate-300 mb-6">Join our mission and help create positive change.</p>
+                    </div>
+                    <button class="w-full bg-white text-brand-purple hover:bg-brand-accent hover:text-brand-dark transition-colors font-bold py-2 px-4 rounded-md text-sm uppercase tracking-wide">Sign Up</button>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-xl border border-white/10 flex flex-col justify-between text-center">
+                    <div>
+                        <i class="fa-solid fa-handshake text-3xl text-brand-accent mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">Partner With Us</h3>
+                        <p class="text-sm text-slate-300 mb-6">Collaborate with Genzingers to expand our impact.</p>
+                    </div>
+                    <button class="w-full bg-white text-brand-purple hover:bg-brand-accent hover:text-brand-dark transition-colors font-bold py-2 px-4 rounded-md text-sm uppercase tracking-wide">Collaborate</button>
+                </div>
+
+                <div class="bg-brand-accent text-brand-dark p-8 rounded-xl flex flex-col justify-between text-center shadow-xl">
+                    <div>
+                        <i class="fa-solid fa-heart-circle-check text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">Support Our Cause</h3>
+                        <p class="text-sm text-slate-950/80 mb-6">Your contributions help us reach more communities and empower more young people.</p>
+                    </div>
+                    <button class="w-full bg-brand-dark text-white hover:bg-slate-800 transition-colors font-bold py-2 px-4 rounded-md text-sm uppercase tracking-wide">Donate Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-brand-dark text-slate-400 pt-16 pb-8 px-6 border-t border-slate-800">
+        <div class="container mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+            
+            <div>
+                <h3 class="text-white text-2xl font-black mb-3 text-brand-accent">GENZINGERS</h3>
+                <p class="text-sm leading-relaxed mb-4">Established in 2025. Bridging youth energy, creative arts, and meaningful community service across regions.</p>
+                <div class="flex space-x-4 text-xl text-slate-400">
+                    <a href="#" class="hover:text-white transition-colors" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="hover:text-white transition-colors" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-white transition-colors" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="md:pl-12">
+                <h4 class="text-white font-bold uppercase tracking-wider text-sm mb-4">Quick Links</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="#" class="hover:text-brand-accent transition-colors">Home</a></li>
+                    <li><a href="#about" class="hover:text-brand-accent transition-colors">About Us</a></li>
+                    <li><a href="#programs" class="hover:text-brand-accent transition-colors">Our Programs</a></li>
+                    <li><a href="#gallery" class="hover:text-brand-accent transition-colors">Gallery</a></li>
+                    <li><a href="#get-involved" class="hover:text-brand-accent transition-colors">Volunteer / Donate</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider text-sm mb-4">Contact Us</h4>
+                <ul class="space-y-3.5 text-sm">
+                    <li class="flex items-center">
+                        <i class="fa-solid fa-envelope mr-3 text-brand-purple text-base"></i>
+                        <a href="mailto:info@genzingers.org" class="hover:text-white">info@genzingers.org</a>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fa-solid fa-phone mr-3 text-brand-purple text-base"></i>
+                        <a href="tel:+910000000000" class="hover:text-white">+91 XXXXX XXXXX</a>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-location-dot mr-3 text-brand-purple text-base mt-0.5"></i>
+                        <span>Assam, India</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container mx-auto max-w-6xl border-t border-slate-800 pt-6 text-center text-xs">
+            <p>&copy; 2026 Genzingers NGO. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
